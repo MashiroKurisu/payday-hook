@@ -1,0 +1,7 @@
+/reports/
+/AGENTS.md
+/DEVELOPMENT.md
+/tools/verify.ps1
+/打工人捞金记.html
+.env*
+node_modules/
