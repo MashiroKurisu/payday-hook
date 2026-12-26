@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>打工人捞金记 · 五关挑战</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#15132e;overflow:hidden;user-select:none;touch-action:none;overscroll-behavior:none}
+main{height:100dvh;display:grid;place-items:center;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+canvas{display:block;touch-action:none;-webkit-tap-highlight-color:transparent}
+#city{position:fixed;inset:0;width:100%;height:100%;z-index:-1;image-rendering:pixelated}
+#game{box-shadow:0 0 0 3px #17132b,0 0 0 5px #675585,0 0 70px #0e0d26cc;cursor:pointer}
+#game:focus-visible{outline:2px solid #ffe981}
+</style>
+</head>
+<body><canvas id="city" aria-hidden="true"></canvas>
+<main><canvas id="game" tabindex="0" aria-label="打工人捞金记，单击或空格出钩，P 暂停，I 查看图鉴，M 切换音效"></canvas></main>
+<script src="engine.js"></script><script src="art.js"></script><script src="scenes/feed.js"></script>
+</body></html>
