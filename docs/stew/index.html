@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#291610">
+<title>瞪眼食 · 一筷子吃穷老板</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#251612;overscroll-behavior:none;overflow:hidden;user-select:none;touch-action:none}
+#alley{position:fixed;left:-2%;top:-46vh;width:104%;height:185vh;object-fit:cover;object-position:50% 42%;filter:blur(7px) brightness(.51) saturate(.9);z-index:-2}
+main{height:100vh;height:100dvh;display:grid;place-items:center;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);background:linear-gradient(90deg,#180f1688,transparent 40% 60%,#180f1688)}
+canvas{display:block;cursor:pointer;box-shadow:0 0 0 2px #160d0b,0 0 0 5px #92512e,0 0 0 9px #30180f,0 10px 120px 22px #0b0202cd;outline:none;touch-action:none}
+canvas:focus-visible{outline:3px solid #ffd885}
+#notice{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+</style>
+</head>
+<body>
+<img id="alley" alt="">
+<main>
+<canvas id="market" width="750" height="1340" tabindex="0" aria-label="瞪眼食。一文一筷，挑食物夹起。数字 1 到 7 对应锅里从上到下的食物，H 看规矩，M 开关声音。"></canvas>
+<div id="notice" role="status" aria-live="polite"></div>
+</main>
+<script src="round.js"></script>
+<script src="ink.js"></script>
+<script src="pot.js"></script>
+<script src="scenes/feed.js"></script>
+</body>
+</html>
