@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#17445a">
+<title>地铁最后一个座位</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;overflow:hidden;overscroll-behavior:none;background:#b7e4df;user-select:none;-webkit-user-select:none;touch-action:none}
+canvas{display:block;width:100vw;height:100vh;height:100dvh;outline:none;touch-action:none}
+#edges{position:fixed;inset:0;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#notice{position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+</style>
+</head>
+<body>
+<canvas id="metro" tabindex="0" aria-label="地铁最后一个座位。看乘客的线索，选出下一站下车的人。数字 1 到 3 选座，回车继续，M 切换声音，R 切换线路图。"></canvas>
+<div id="edges"></div>
+<div id="notice" role="status" aria-live="polite"></div>
+<script src="clues.js"></script>
+<script src="game.js"></script>
+<script src="layout.js"></script>
+<script src="draw.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

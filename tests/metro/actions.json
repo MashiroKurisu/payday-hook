@@ -1,0 +1,97 @@
+{
+  "steps": [
+    {
+      "id": "pick-seat-b",
+      "name": "花市口选中间乘客",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.52
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.39,
+          "y": 0.45,
+          "width": 0.22,
+          "height": 0.16,
+          "min_fraction": 0.13
+        }
+      }
+    },
+    {
+      "id": "open-map",
+      "name": "从站牌展开线路图",
+      "scene": "feed",
+      "canvas_point": {
+        "x": 0.76,
+        "y": 0.207
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    },
+    {
+      "id": "continue-trip",
+      "name": "详情页继续到钟楼",
+      "scene": "detail",
+      "canvas_point": {
+        "x": 0.61,
+        "y": 0.876
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.36,
+          "y": 0.435,
+          "width": 0.29,
+          "height": 0.27,
+          "min_fraction": 0.16
+        }
+      }
+    },
+    {
+      "id": "pick-next",
+      "name": "回到车厢再选一次",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.5,
+        "y": 0.52
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "region_change": {
+          "x": 0.18,
+          "y": 0.46,
+          "width": 0.64,
+          "height": 0.17,
+          "min_fraction": 0.08
+        }
+      }
+    },
+    {
+      "id": "reopen-map",
+      "name": "再次展开线路图查看本次进度",
+      "scene": "feed-return",
+      "canvas_point": {
+        "x": 0.76,
+        "y": 0.207
+      },
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "scene": "detail"
+      }
+    }
+  ]
+}
